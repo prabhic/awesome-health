@@ -70,3 +70,4 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
 
+- [Longevity Review PhenoAge Calculator](https://longevityfrontier.co/labs/phenoage) - Free browser-side Levine PhenoAge biological-age calculator from nine routine blood markers (CMP, CBC with differential, hs-CRP), plus guideline reference-range readers for ApoB, HbA1c and hs-CRP.

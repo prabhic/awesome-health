@@ -35,7 +35,7 @@ A community driven list of useful Health Resources. Other amazingly awesome list
 
 ## Exercise
 
-*Exercise*
+* [Awesome AI Workouts](https://github.com/pastelift/awesome-ai-workouts) - Copy-paste prompts for generating workout plans with ChatGPT, Claude, or Gemini, plus ready-made sample programs.
 
 
 ## Health Organizations

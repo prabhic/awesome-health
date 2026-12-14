@@ -69,4 +69,4 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 ## Calculators
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
-
+- [Health Vietnam](https://healthvietnam.com/en/tools) - 16 free, 100% browser-private clinical & nutrition calculators (WHO Asia-Pacific BMI/BMR/TDEE, GLP-1 & fitness protein, WHtR body fat, macros, HbA1c ↔ eAG, lipid panel, blood pressure & MAP, HOMA-IR/TyG, SI ↔ mg/dL lab unit converter, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, CBC/ANC, sleep cycles, MET 2024 exercise, due date & ovulation) backed by an open 15-language health directory.

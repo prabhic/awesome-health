@@ -37,6 +37,8 @@ A community driven list of useful Health Resources. Other amazingly awesome list
 
 *Exercise*
 
+- [Pace Chart](https://pacechart.org/) - Free running pace chart and printable marathon, half marathon, 10K, and 5K pace band generator (mile and kilometer splits).
+
 
 ## Health Organizations
 

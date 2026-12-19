@@ -69,4 +69,5 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 ## Calculators
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
+- [Japanese Tea Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) - Free, zero-login daily caffeine intake calculator comparing Japanese teas and coffee benchmarks against the FDA 400 mg reference, backed by verified MAFF, MEXT, USDA, and CSPI open data ([CC-BY-4.0 dataset](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)).
 

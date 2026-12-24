@@ -69,4 +69,5 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 ## Calculators
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
+- [Water Intake Calculator](https://z-ax.com/water/water-intake-calculator/) - Free daily water target from body weight, exercise minutes and climate, in ml, oz and cups, with an hour by hour drinking schedule. Compares the result with EFSA and US National Academies reference intakes.
 

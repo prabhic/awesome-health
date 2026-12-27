@@ -69,4 +69,5 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 ## Calculators
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
+- [SleepCalcPro](https://sleepcalcpro.com) — Free, no-signup sleep calculator for bedtime and wake-up times based on 90-minute sleep cycles, naps, sleep debt and sleep by age.
 

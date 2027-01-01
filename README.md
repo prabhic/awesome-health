@@ -69,4 +69,4 @@ Healt Palpitations in a Healthy Heart - http://www.heartmdinstitute.com/126-hmd-
 ## Calculators
 
 - [Calorique](https://calorique.io/) - Free nutrition calculators using Mifflin-St Jeor BMR and Compendium of Physical Activities. TDEE, macros, calorie deficit, BMI, activity calorie burn. ACSM-aligned methodology.
-
+- [eGFR & Creatinine Converter (CKD-EPI 2021)](https://moretea-lab.tech/tools/egfr-creatinine-converter/) - Free browser-based kidney function calculator using the race-free CKD-EPI 2021 equation with serum creatinine unit conversion (mg/dL to µmol/L) and CKD stage reference; no sign-up.
